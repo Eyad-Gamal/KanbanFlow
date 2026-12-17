@@ -362,7 +362,7 @@ export default function HomePage() {
 
         <footer className="border-t border-slate-200 bg-white px-4 py-10 sm:px-6 dark:border-slate-800 dark:bg-slate-950">
           <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-sm text-slate-600 sm:flex-row dark:text-slate-400">
-            <p>&copy; {new Date().getFullYear()} KanbanFlow &middot; CodeAlpha Collaborative Project Management Tool.</p>
+            <p>&copy; {new Date().getFullYear()} KanbanFlow &middot; Collaborative Project Management Tool.</p>
             <div className="flex gap-6">
               <Link href="/features" className="hover:text-indigo-600 dark:hover:text-white">
                 Architecture
