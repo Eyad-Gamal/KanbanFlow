@@ -1,5 +1,5 @@
 {
-  "name": "codealpha-project-management-tool",
+  "name": "kanbanflow",
   "version": "1.0.0",
   "private": true,
   "description": "Collaborative Project Management Tool (Kanban + Real-Time WebSockets + Enterprise Security & Performance + SEO)",
