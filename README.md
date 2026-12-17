@@ -13,8 +13,6 @@
 [![Redis](https://img.shields.io/badge/Redis-Cache%20%26%20Rate%20Limit-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-Light%20%2F%20Dark-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-**CodeAlpha Internship — Task 3 (`CodeAlpha_ProjectManagementTool`)**
-
 [Features](#-core-features) · [Architecture](#-system-architecture) · [Security](#-backend--api-security-owasp-api-top-10) · [Performance](#-high-performance-engineering--benchmarks) · [SEO](#-technical--on-page-seo) · [API Reference](#-rest-api--websocket-reference) · [Quick Start](#-quick-start)
 
 </div>
@@ -230,7 +228,7 @@ Measured using [`apps/api/tests/load-benchmark.mjs`](apps/api/tests/load-benchma
 ## Monorepo Structure
 
 ```text
-CodeAlpha_ProjectManagementTool/
+KanbanFlow/
 ├── apps/
 │   ├── api/                        # Express REST API v1 + Socket.io + Prisma + Redis/LRU
 │   │   ├── prisma/
@@ -268,8 +266,8 @@ CodeAlpha_ProjectManagementTool/
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_ProjectManagementTool.git
-cd CodeAlpha_ProjectManagementTool
+git clone https://github.com/<your-username>/KanbanFlow.git
+cd KanbanFlow
 npm install
 ```
 
@@ -369,6 +367,6 @@ node apps/api/tests/load-benchmark.mjs
 
 <div align="center">
 
-Built with precision for **CodeAlpha Task 3** · MIT License
+Built with precision · MIT License
 
 </div>
